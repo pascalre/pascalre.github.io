@@ -32,7 +32,6 @@ export interface Project {
 export interface PhotoRef { src: string; alt: string; caption?: string; position?: string }
 export interface Job { role: string; company: string; logo?: string; period: string; points?: string[]; photos?: PhotoRef[] }
 export interface Skills {
-  certifications: { name: string; issuer: string; logo?: string; status?: string; url?: string }[];
   /** Items are a name ("Go") or { name, icon } when the logo file has a different name */
   stack: { group: string; items: (string | { name: string; icon?: string })[] }[];
 }

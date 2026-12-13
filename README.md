@@ -22,7 +22,7 @@ Content lives in YAML under `src/data/`. You don't need to touch any `.astro` fi
 | `about.yml` | "Away from the keyboard" tiles |
 | `projects.yml` | Open source projects, first one large (star counts load live from GitHub) |
 | `experience.yml` | Work history, newest first |
-| `skills.yml` | Certifications and tool stack |
+| `skills.yml` | Tool stack |
 | `posts.yml` | Articles published elsewhere, and a fallback for dev.to |
 
 - **Project screenshots:** save them in `src/assets/screenshots/` (landscape, about 1440×760)
@@ -30,10 +30,10 @@ Content lives in YAML under `src/data/`. You don't need to touch any `.astro` fi
 - **Photo:** save it as `src/assets/portrait.jpg` (`.png`, `.webp` or `.avif` work too).
   Portrait format 4:5 fits best, at least 1080 px wide. Astro generates optimised AVIF and
   WebP versions at build time. Without a photo, the hero shows your initials.
-- **Logos:** every tool, company, school, certification issuer and article platform gets a logo
+- **Logos:** every tool, company, school and article platform gets a logo
   from `src/assets/logos/<name>.svg`. The file name is the label in lower case with dashes
   (`Google Cloud` → `google-cloud.svg`, `dmTECH` → `dmtech.svg`, `solace.com` → `solace.svg`).
-  If the file name differs, set `icon:` (tool stack) or `logo:` (experience, certifications).
+  If the file name differs, set `icon:` (tool stack) or `logo:` (experience).
   `.png`, `.webp` and `.jpg` work too. Without a file, a monogram tile is shown.
   Very dark logo parts switch to the text colour in dark mode automatically.
   Included logos come from [gilbarbara/logos](https://github.com/gilbarbara/logos) and

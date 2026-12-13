@@ -99,31 +99,17 @@ const LATEST = 5;
 
   <section class="section" id="skills" aria-labelledby="skills-h">
     <h2 id="skills-h">What I work with</h2>
-    <div class="skills">
-      <div>
-        <h3 class="group">Certifications</h3>
-        <ul class="certs">
-          {skills.certifications.map((c) => (
-            <li>
-              <Logo name={c.issuer} icon={c.logo} class="logo--badge" />
-              {c.url ? <a href={c.url} target="_blank" rel="noopener">{c.name}</a> : <strong>{c.name}</strong>}
-              <span>{c.issuer}{c.status && `, ${c.status.toLowerCase()}`}</span>
-            </li>
-          ))}
-        </ul>
-      </div>
-      <dl class="stack">
-        {skills.stack.map((g) => (
-          <div>
-            <dt>{g.group}</dt>
-            <dd><ul>{g.items.map((i) => {
-              const item = typeof i === 'string' ? { name: i } : i;
-              return <li><Logo name={item.name} icon={item.icon} />{item.name}</li>;
-            })}</ul></dd>
-          </div>
-        ))}
-      </dl>
-    </div>
+    <dl class="stack">
+      {skills.stack.map((g) => (
+        <div>
+          <dt>{g.group}</dt>
+          <dd><ul>{g.items.map((i) => {
+            const item = typeof i === 'string' ? { name: i } : i;
+            return <li><Logo name={item.name} icon={item.icon} />{item.name}</li>;
+          })}</ul></dd>
+        </div>
+      ))}
+    </dl>
   </section>
 
   <section class="section" id="about" aria-labelledby="about-h">
