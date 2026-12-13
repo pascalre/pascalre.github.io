@@ -13,6 +13,7 @@ stack:
       - Prometheus
       - Grafana
       - OpenTelemetry
+      - Datadog
       - Elastic
   - group: Cloud and platform
     items: [Google Cloud, Azure, Kubernetes, Terraform]
