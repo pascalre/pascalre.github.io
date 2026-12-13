@@ -25,6 +25,8 @@ export interface Tile {
 export interface Project {
   name: string; url: string; repo?: string; role: string;
   language: string; stars?: number; description: string;
+  /** Screenshot in src/assets/screenshots, its alt text and an optional live demo */
+  image?: string; alt?: string; demo?: string;
 }
 /** A photo in src/assets/photos. `position` is a CSS object-position, e.g. "50% 20%" to keep faces in view. */
 export interface PhotoRef { src: string; alt: string; caption?: string; position?: string }

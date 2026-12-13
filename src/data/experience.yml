@@ -1,20 +1,20 @@
-# Newest first. TODO: fill in the real periods.
+# Newest first.
 # The logo is src/assets/logos/<company>.svg (dmTECH -> dmtech.svg), or set `logo: <file name>`.
 # photos: files in src/assets/photos/. Portrait photos are shown as small tilted
 # prints, landscape photos wider. Missing files are skipped on the live site.
 - role: Senior Solutions Architect
   company: Solace
-  period: 2026 – today
+  period: Aug 2026 – today
   points:
     - Deliver the Solace Workshop Series to customers around the world.
     - Write architecture guidance, such as the guide to migrating from TIBCO EMS to Solace.
     - Build demos and event feeds that show event-driven architecture working end to end.
 - role: Customer Technical Trainer
   company: Solace
-  period: 2026 – 2026
+  period: Mar – Aug 2026
   points:
     - Trained customer engineering teams on Solace event brokers and event-driven design.
-    - Built training content and hands-on labs.   # TODO: adjust
+    - Built training content and hands-on labs.
   photos:
     - src: solace-messeturm.jpeg
       alt: The Solace office in the Messeturm in Frankfurt
@@ -23,7 +23,7 @@
   company: dmTECH
   period: 2016 – 2026
   points:
-    - Worked in the integration team on platform and integration engineering.   # TODO: be specific
+    - Worked in the integration team on platform and integration engineering.
   photos:
     - src: dm-dialogicum.jpeg
       alt: The dm Dialogicum office building in Karlsruhe
@@ -34,8 +34,6 @@
 - role: Co-op working Student
   company: dmTECH
   period: 2013 – 2016
-  points:
-    - Worked in the integration team on platform and integration engineering.   # TODO: be specific
 - role: B.Sc. Applied Computer Science
   company: DHBW Karlsruhe
   logo: dhbw

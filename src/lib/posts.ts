@@ -19,6 +19,11 @@ export interface PostItem {
 /** dev.to usernames to import articles from */
 const DEVTO_USERS = ['reitermann'];
 
+/** dev.to articles that should not appear on the site (the last part of the URL) */
+const HIDDEN = [
+  'unlocking-the-future-my-ai-agent-mesh-portfolio-backend-for-the-new-year-new-you-challenge-3cam',
+];
+
 interface DevtoArticle {
   title: string;
   url: string;
@@ -88,7 +93,7 @@ export function getAllPosts(): Promise<PostItem[]> {
     const merged: PostItem[] = [];
     for (const p of [...local, ...devto, ...fromYaml]) {
       const k = key(p.url);
-      if (seen.has(k)) continue;
+      if (seen.has(k) || HIDDEN.includes(k)) continue;
       seen.add(k);
       merged.push(p);
     }

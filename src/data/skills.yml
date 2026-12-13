@@ -1,8 +1,5 @@
-certifications:     # TODO: list each Solace certification by its exact name
+certifications:
   # The logo is taken from the issuer (Solace -> solace.svg), or set `logo: <file name>`.
-  - name: Solace certifications
-    issuer: Solace
-    status: Refreshing in 2026
   - name: Associate Cloud Engineer
     issuer: Google Cloud
     status: In progress

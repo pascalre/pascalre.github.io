@@ -1,4 +1,27 @@
-# Open source and demo projects. "repo" enables live GitHub star counts.
+# Open source and demo projects. The first entry is shown large.
+#   repo:  owner/name, enables live GitHub star counts
+#   image: screenshot file in src/assets/screenshots/ (landscape, about 1440x760)
+#   alt:   describes the screenshot
+#   demo:  URL of a running demo
+- name: Sankey Explorer for Solace
+  repo: SolaceLabs/sankey-explorer-for-solace
+  url: https://github.com/SolaceLabs/sankey-explorer-for-solace
+  role: Author
+  language: TypeScript, React
+  image: sankey-explorer.png
+  alt: Sankey diagram showing topics flowing into queues and subscribers
+  description: >-
+    See which topics flow into which queues and subscribers on a Solace
+    broker, read live from its management API. Wildcard-aware, across
+    multiple brokers and VPNs.
+- name: solace-prometheus-exporter
+  repo: solacecommunity/solace-prometheus-exporter
+  url: https://github.com/solacecommunity/solace-prometheus-exporter
+  role: Maintainer
+  language: Go
+  description: >-
+    Exposes metrics from Solace event brokers to Prometheus, so you can
+    watch queues, clients and message rates in Grafana.
 - name: vscode-yaml-sort
   repo: pascalre/vscode-yaml-sort
   url: https://github.com/pascalre/vscode-yaml-sort
@@ -8,19 +31,14 @@
   description: >-
     A VS Code extension that sorts, formats and validates YAML files,
     including custom key orders for Kubernetes and Helm.
-- name: solace-prometheus-exporter
-  repo: solacecommunity/solace-prometheus-exporter
-  url: https://github.com/solacecommunity/solace-prometheus-exporter
-  role: Maintainer
-  language: Go
-  description: >-
-    Exposes metrics from Solace event brokers to Prometheus, so you can
-    watch queues, clients and message rates in Grafana.
 - name: Orbital Mesh
   repo: pascalre/orbital-mesh
   url: https://github.com/pascalre/orbital-mesh
   role: Author
   language: Go, Three.js
+  image: orbital-mesh.png
+  alt: 3D globe showing tracked satellites
+  demo: https://london.solace.rocks/orbital-mesh/
   description: >-
     A live demo that tracks satellites and streams their positions as
     events over WebSockets into a 3D globe.
