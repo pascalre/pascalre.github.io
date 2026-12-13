@@ -19,7 +19,6 @@ Content lives in YAML under `src/data/`. You don't need to touch any `.astro` fi
 |---|---|
 | `profile.yml` | Name, role, intro, photo, email |
 | `links.yml` | Profile links (hero and footer) |
-| `about.yml` | "Away from the keyboard" tiles |
 | `projects.yml` | Open source projects, first one large (star counts load live from GitHub) |
 | `experience.yml` | Work history, newest first |
 | `skills.yml` | Tool stack |
@@ -38,8 +37,6 @@ Content lives in YAML under `src/data/`. You don't need to touch any `.astro` fi
   Very dark logo parts switch to the text colour in dark mode automatically.
   Included logos come from [gilbarbara/logos](https://github.com/gilbarbara/logos) and
   [Simple Icons](https://simpleicons.org) (both CC0); the brands belong to their owners.
-- **About tiles:** `color` is `sun | mint | rose | sky | lilac`, `size` is `wide | tall | normal`.
-  The grid has 4 columns, so order tiles so each row adds up to 4 (wide counts as 2).
 
 ## Writing
 

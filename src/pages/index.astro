@@ -7,7 +7,7 @@ import { photo, isLandscape } from '../lib/photos';
 import Socials from '../components/Socials.astro';
 import Portrait from '../components/Portrait.astro';
 import PostList from '../components/PostList.astro';
-import { profile, about, experience, skills } from '../lib/data';
+import { profile, experience, skills } from '../lib/data';
 import { withStars } from '../lib/github';
 import { getAllPosts } from '../lib/posts';
 
@@ -110,31 +110,5 @@ const LATEST = 5;
         </div>
       ))}
     </dl>
-  </section>
-
-  <section class="section" id="about" aria-labelledby="about-h">
-    <h2 id="about-h">Away from the keyboard</h2>
-    <div class="tiles">
-      {about.map((t) => {
-        const img = photo(t.photo);
-        const hasText = !!(t.title || t.text || t.items);
-        if (t.photo && !img && !hasText && !import.meta.env.DEV) return null;
-        const cls = ['tile', `tile--${t.color ?? 'sky'}`, `tile--${t.size ?? 'normal'}`, (img || (t.photo && import.meta.env.DEV)) && 'tile--photo', !hasText && 'tile--bare'];
-        return (
-          <article class:list={cls}>
-            {t.photo && <Photo src={t.photo} alt={t.alt ?? t.title ?? ''} position={t.position} class="tile-img"
-              sizes={t.size === 'wide' ? '(max-width: 560px) 92vw, (max-width: 860px) 92vw, 34rem' : '(max-width: 560px) 92vw, (max-width: 860px) 46vw, 17rem'} />}
-            {hasText && (
-              <div class="tile-body">
-                {t.emoji && !img && <span class="tile-emoji" aria-hidden="true">{t.emoji}</span>}
-                {t.title && <h3>{t.title}</h3>}
-                {t.text && <p>{t.text}</p>}
-                {t.items && <ul>{t.items.map((i) => <li>{i}</li>)}</ul>}
-              </div>
-            )}
-          </article>
-        );
-      })}
-    </div>
   </section>
 </Base>
