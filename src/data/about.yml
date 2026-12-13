@@ -8,38 +8,10 @@
 # moves the crop (e.g. "50% 25%" keeps faces in view). Until the file exists,
 # `npm run dev` shows a placeholder and the live site skips pure photo tiles.
 - title: Family
-  photo: family.jpg
-  alt: TODO describe the photo, e.g. "Pascal with his family on a hike"
+  emoji: "🏡"
+  color: sun
   size: wide
-  text: >-
-    TODO: One or two sentences about your family. Keep it as personal
-    as you like, this is the human part of the page.
-- title: Football
-  photo: football.jpg
-  alt: TODO describe the photo
-  size: tall
-  text: TODO one line, e.g. your club or the team you support.
-- title: Clubs
-  emoji: "🤝"
-  color: mint
-  size: normal
-  text: Where you can find me outside of work.
-  items:           # TODO: your memberships
-    - TODO Verein name, role
-    - TODO Verein name, role
-- title: Where I’m from
-  photo: home.jpg
-  alt: TODO describe the photo, e.g. "View over my home town"
-  size: wide
-  text: TODO a sentence about your home town.
-- title: Hobbies
-  emoji: "🚴"
-  color: rose
-  size: normal
-  items:           # TODO
-    - TODO hobby
-    - TODO hobby
-    - TODO hobby
+  text: I’m married and a dad of three.
 - title: Based in Karlsruhe
   emoji: "📍"
   color: lilac
@@ -47,11 +19,3 @@
   text: >-
     Working remote-first from Karlsruhe, Germany, with customers all over
     the world.
-- title: Currently learning
-  emoji: "📚"
-  color: sky
-  size: wide
-  items:
-    - French
-    - Google Cloud Associate Cloud Engineer
-    - Event-driven API governance at scale

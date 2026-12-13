@@ -25,53 +25,33 @@ const LATEST = 5;
     <Portrait />
   </section>
 
-  <section class="section" id="about" aria-labelledby="about-h">
-    <h2 id="about-h">Away from the keyboard</h2>
-    <div class="tiles">
-      {about.map((t) => {
-        const img = photo(t.photo);
-        const hasText = !!(t.title || t.text || t.items);
-        if (t.photo && !img && !hasText && !import.meta.env.DEV) return null;
-        const cls = ['tile', `tile--${t.color ?? 'sky'}`, `tile--${t.size ?? 'normal'}`, (img || (t.photo && import.meta.env.DEV)) && 'tile--photo', !hasText && 'tile--bare'];
-        return (
-          <article class:list={cls}>
-            {t.photo && <Photo src={t.photo} alt={t.alt ?? t.title ?? ''} position={t.position} class="tile-img"
-              sizes={t.size === 'wide' ? '(max-width: 560px) 92vw, (max-width: 860px) 92vw, 34rem' : '(max-width: 560px) 92vw, (max-width: 860px) 46vw, 17rem'} />}
-            {hasText && (
-              <div class="tile-body">
-                {t.emoji && !img && <span class="tile-emoji" aria-hidden="true">{t.emoji}</span>}
-                {t.title && <h3>{t.title}</h3>}
-                {t.text && <p>{t.text}</p>}
-                {t.items && <ul>{t.items.map((i) => <li>{i}</li>)}</ul>}
-              </div>
-            )}
-          </article>
-        );
-      })}
-    </div>
-  </section>
-
   <section class="section" id="work" aria-labelledby="work-h">
     <h2 id="work-h">Things I build and maintain</h2>
     <ul class="projects">
-      {projects.map((p) => (
-        <li class="project">
-          <a class="project-link" href={p.url} target="_blank" rel="noopener">
-            <h3>{p.name}</h3>
-            <p>{p.description}</p>
-            <p class="project-meta">
-              <span>{p.role}</span>
-              <span>{p.language}</span>
-              {p.repo && (
-                <span class="stars" hidden={!p.stars}>
-                  <Icon name="star" /><span>{p.stars}</span>
-                  <span class="visually-hidden"> stars on GitHub</span>
-                </span>
-              )}
-            </p>
-          </a>
-        </li>
-      ))}
+      {projects.map((p, n) => {
+        const shot = photo(p.image);
+        return (
+          <li class:list={['project', { 'project--featured': n === 0, 'project--shot': shot }]}>
+            {shot && <Photo src={p.image} alt={p.alt ?? ''} class="project-shot"
+              sizes={n === 0 ? '(max-width: 860px) 92vw, 36rem' : '(max-width: 860px) 92vw, 32rem'} />}
+            <div class="project-body">
+              <h3><a class="project-link" href={p.url} target="_blank" rel="noopener">{p.name}</a></h3>
+              <p>{p.description}</p>
+              {p.demo && <p><a class="project-demo" href={p.demo} target="_blank" rel="noopener">Live demo ↗</a></p>}
+              <p class="project-meta">
+                <span>{p.role}</span>
+                <span>{p.language}</span>
+                {p.repo && (
+                  <span class="stars" hidden={!p.stars}>
+                    <Icon name="star" /><span>{p.stars}</span>
+                    <span class="visually-hidden"> stars on GitHub</span>
+                  </span>
+                )}
+              </p>
+            </div>
+          </li>
+        );
+      })}
     </ul>
     <p class="more"><a href="https://github.com/pascalre" target="_blank" rel="noopener">More on GitHub</a></p>
 
@@ -111,6 +91,12 @@ const LATEST = 5;
     </ol>
   </section>
 
+  <section class="section" id="articles" aria-labelledby="articles-h">
+    <h2 id="articles-h">Articles</h2>
+    <PostList posts={posts.slice(0, LATEST)} />
+    {posts.length > LATEST && <p class="more"><a href="/blog/">All {posts.length} articles</a></p>}
+  </section>
+
   <section class="section" id="skills" aria-labelledby="skills-h">
     <h2 id="skills-h">What I work with</h2>
     <div class="skills">
@@ -140,9 +126,29 @@ const LATEST = 5;
     </div>
   </section>
 
-  <section class="section" id="articles" aria-labelledby="articles-h">
-    <h2 id="articles-h">Articles</h2>
-    <PostList posts={posts.slice(0, LATEST)} />
-    {posts.length > LATEST && <p class="more"><a href="/blog/">All {posts.length} articles</a></p>}
+  <section class="section" id="about" aria-labelledby="about-h">
+    <h2 id="about-h">Away from the keyboard</h2>
+    <div class="tiles">
+      {about.map((t) => {
+        const img = photo(t.photo);
+        const hasText = !!(t.title || t.text || t.items);
+        if (t.photo && !img && !hasText && !import.meta.env.DEV) return null;
+        const cls = ['tile', `tile--${t.color ?? 'sky'}`, `tile--${t.size ?? 'normal'}`, (img || (t.photo && import.meta.env.DEV)) && 'tile--photo', !hasText && 'tile--bare'];
+        return (
+          <article class:list={cls}>
+            {t.photo && <Photo src={t.photo} alt={t.alt ?? t.title ?? ''} position={t.position} class="tile-img"
+              sizes={t.size === 'wide' ? '(max-width: 560px) 92vw, (max-width: 860px) 92vw, 34rem' : '(max-width: 560px) 92vw, (max-width: 860px) 46vw, 17rem'} />}
+            {hasText && (
+              <div class="tile-body">
+                {t.emoji && !img && <span class="tile-emoji" aria-hidden="true">{t.emoji}</span>}
+                {t.title && <h3>{t.title}</h3>}
+                {t.text && <p>{t.text}</p>}
+                {t.items && <ul>{t.items.map((i) => <li>{i}</li>)}</ul>}
+              </div>
+            )}
+          </article>
+        );
+      })}
+    </div>
   </section>
 </Base>

@@ -20,13 +20,13 @@ Content lives in YAML under `src/data/`. You don't need to touch any `.astro` fi
 | `profile.yml` | Name, role, intro, photo, email |
 | `links.yml` | Profile links (hero and footer) |
 | `about.yml` | "Away from the keyboard" tiles |
-| `projects.yml` | Open source projects (star counts load live from GitHub) |
+| `projects.yml` | Open source projects, first one large (star counts load live from GitHub) |
 | `experience.yml` | Work history, newest first |
 | `skills.yml` | Certifications and tool stack |
 | `posts.yml` | Articles published elsewhere, and a fallback for dev.to |
 
-Search for `TODO` to find everything that still needs your input.
-
+- **Project screenshots:** save them in `src/assets/screenshots/` (landscape, about 1440×760)
+  and set `image:` and `alt:` in `projects.yml`. `demo:` adds a "Live demo" link.
 - **Photo:** save it as `src/assets/portrait.jpg` (`.png`, `.webp` or `.avif` work too).
   Portrait format 4:5 fits best, at least 1080 px wide. Astro generates optimised AVIF and
   WebP versions at build time. Without a photo, the hero shows your initials.

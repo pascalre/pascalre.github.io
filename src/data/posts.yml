@@ -3,6 +3,10 @@
 # below are only a fallback in case the dev.to API is unreachable.
 # date: YYYY-MM-DD
 # logo: optional file name in src/assets/logos/, otherwise taken from `where`
+- title: "Looking Inside a Solace Broker: See What Exists and Who Depends on It"
+  url: https://solace.com/blog/looking-inside-solace-broker/
+  date: 2026-10-22
+  where: solace.com
 - title: The Architect's Guide to Migrating from TIBCO EMS to Solace
   url: https://solace.com/wp/migrating-tibco-ems-solace/
   date: 2026-07-01
