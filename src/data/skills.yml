@@ -1,8 +1,3 @@
-certifications:
-  # The logo is taken from the issuer (Solace -> solace.svg), or set `logo: <file name>`.
-  - name: Associate Cloud Engineer
-    issuer: Google Cloud
-    status: In progress
 stack:
   # Logos come from src/assets/logos/<name>.svg, e.g. "Google Cloud" -> google-cloud.svg.
   # Use { name, icon } when the file name differs from the label.
