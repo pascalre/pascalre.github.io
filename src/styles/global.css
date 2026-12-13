@@ -260,9 +260,7 @@ code { font-family: var(--mono); font-size: .88em; }
 .job-head { display: flex; align-items: center; gap: 1rem; }
 .timeline h3 { font-size: 1.3rem; font-weight: 700; letter-spacing: -.015em; }
 .where { color: var(--accent); font-weight: 600; margin-top: .2rem; }
-.timeline ul { margin-top: .75rem; padding-left: 4rem; display: grid; gap: .35rem; color: var(--muted); max-width: 40rem; }
-.timeline ul li { display: block; padding-left: 1rem; }
-.timeline ul li::before { content: "–"; position: absolute; left: 0; }
+.job-text { margin-top: .75rem; padding-left: 4rem; color: var(--muted); max-width: 44rem; }
 
 /* Photos in the timeline: portrait shots as tilted prints, landscape shots wider */
 .job-photos { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 1.25rem 1.5rem; margin: 1.5rem 0 0 4rem; }
@@ -371,7 +369,7 @@ code { font-family: var(--mono); font-size: .88em; }
   .timeline li { grid-template-columns: 1fr; gap: .4rem; }
   .when { text-align: left; padding-left: 2rem; order: 0; }
   .timeline > li > div { padding-left: 1.5rem; }
-  .timeline ul { padding-left: 0; }
+  .job-text { padding-left: 0; }
   .logo--badge { --size: 2.5rem; padding: .4rem; }
   .posts a { flex-direction: column; }
 }

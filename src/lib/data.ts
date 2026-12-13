@@ -21,7 +21,7 @@ export interface Project {
 }
 /** A photo in src/assets/photos. `position` is a CSS object-position, e.g. "50% 20%" to keep faces in view. */
 export interface PhotoRef { src: string; alt: string; caption?: string; position?: string }
-export interface Job { role: string; company: string; logo?: string; period: string; points?: string[]; photos?: PhotoRef[] }
+export interface Job { role: string; company: string; logo?: string; period: string; text?: string; photos?: PhotoRef[] }
 export interface Skills {
   /** Items are a name ("Go") or { name, icon } when the logo file has a different name */
   stack: { group: string; items: (string | { name: string; icon?: string })[] }[];

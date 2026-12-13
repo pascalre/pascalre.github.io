@@ -68,7 +68,7 @@ const LATEST = 5;
                 <p class="where">{e.company}</p>
               </div>
             </div>
-            {e.points && <ul>{e.points.map((pt) => <li>{pt}</li>)}</ul>}
+            {e.text && <p class="job-text">{e.text}</p>}
             {e.photos?.some((ph) => photo(ph.src) || import.meta.env.DEV) && (
               <div class="job-photos">
                 {e.photos.map((ph) => {

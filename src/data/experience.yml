@@ -1,20 +1,25 @@
 # Newest first.
 # The logo is src/assets/logos/<company>.svg (dmTECH -> dmtech.svg), or set `logo: <file name>`.
+# text: a short paragraph about the role.
 # photos: files in src/assets/photos/. Portrait photos are shown as small tilted
 # prints, landscape photos wider. Missing files are skipped on the live site.
 - role: Senior Solutions Architect
   company: Solace
   period: Aug 2026 – today
-  points:
-    - Deliver the Solace Workshop Series to customers around the world.
-    - Write architecture guidance, such as the guide to migrating from TIBCO EMS to Solace.
-    - Build demos and event feeds that show event-driven architecture working end to end.
+  text: >-
+    I help enterprises move to event-driven architecture and deliver the Solace
+    Workshop Series to participants worldwide. I also build what makes that
+    scale: tools like the Sankey Explorer, and an internal AI-powered enablement
+    platform. It generates workshops and graphics, and prepares our sales,
+    partner and professional services teams for sales conversations, value
+    stories and delivery work.
 - role: Customer Technical Trainer
   company: Solace
   period: Mar – Aug 2026
-  points:
-    - Trained customer engineering teams on Solace event brokers and event-driven design.
-    - Built training content and hands-on labs.
+  text: >-
+    I trained enterprise customers in event-driven architecture and messaging
+    through hands-on workshops and technical deep dives. I also wrote the
+    architect’s guide to migrating from TIBCO EMS to Solace.
   photos:
     - src: solace-messeturm.jpeg
       alt: The Solace office in the Messeturm in Frankfurt
@@ -22,8 +27,11 @@
 - role: DevOps and Integration Engineer
   company: dmTECH
   period: 2016 – 2026
-  points:
-    - Worked in the integration team on platform and integration engineering.
+  text: >-
+    In dmTECH’s integration team, I operated and evolved an integration platform
+    with more than 14,000 endpoints across Europe. I did the market analysis that
+    led our team to choose Solace, and we built the platform together. Today it
+    connects dm’s stores in all 14 countries.
   photos:
     - src: dm-dialogicum.jpeg
       alt: The dm Dialogicum office building in Karlsruhe
@@ -31,10 +39,19 @@
     - src: solace-user-group.jpeg
       alt: Pascal on stage presenting at the Solace User Group
       caption: Speaking about dm’s event-driven journey at the Solace User Group
-- role: Co-op working Student
+- role: Co-op Student
   company: dmTECH
   period: 2013 – 2016
+  text: >-
+    During my dual studies, I centralised logging, built a Grafana monitoring
+    platform, administered TIBCO-based integration systems and helped automate
+    them.
 - role: B.Sc. Applied Computer Science
   company: DHBW Karlsruhe
   logo: dhbw
   period: 2013 – 2016
+  text: >-
+    A practice-driven degree covering high-performance computing, computer
+    graphics, e-business, consulting and technical pre-sales. My thesis was about
+    process and infrastructure monitoring for a service-oriented integration
+    landscape.
