@@ -4,6 +4,7 @@
 // `icon` prop, or the name in lower case with dashes ("Google Cloud" -> google-cloud).
 // If no file exists, it shows a monogram tile with the initials instead.
 import { Image } from 'astro:assets';
+import { optimize } from 'svgo';
 
 interface Props { name: string; icon?: string; class?: string }
 const { name, icon, class: cls = '' } = Astro.props;
@@ -22,6 +23,13 @@ let svg = find(svgs, slug);
 const raster = svg ? undefined : find(rasters, slug)?.default;
 
 if (svg) {
+  // Shrink before inlining: drops metadata and comments and shortens path data.
+  // Colours stay untouched, the dark mode rule below relies on hex values.
+  svg = optimize(svg, {
+    multipass: true,
+    floatPrecision: 1,
+    plugins: [{ name: 'preset-default', params: { overrides: { convertColors: false } } }],
+  }).data;
   svg = svg
     .replace(/<\?xml[^>]*>|<!DOCTYPE[^>]*>|<title>.*?<\/title>/gs, '')
     // Keep ids unique on the page
