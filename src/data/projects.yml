@@ -24,7 +24,7 @@
     watch queues, clients and message rates in Grafana.
 - name: vscode-yaml-sort
   repo: pascalre/vscode-yaml-sort
-  url: https://github.com/pascalre/vscode-yaml-sort
+  url: https://marketplace.visualstudio.com/items?itemName=PascalReitermann93.vscode-yaml-sort
   role: Author and maintainer
   language: TypeScript
   stars: 46
@@ -33,12 +33,11 @@
     including custom key orders for Kubernetes and Helm.
 - name: Orbital Mesh
   repo: pascalre/orbital-mesh
-  url: https://github.com/pascalre/orbital-mesh
+  url: https://london.solace.rocks/orbital-mesh/
   role: Author
   language: Go, Three.js
   image: orbital-mesh.png
   alt: 3D globe showing tracked satellites
-  demo: https://london.solace.rocks/orbital-mesh/
   description: >-
     A live demo that tracks satellites and streams their positions as
     events over WebSockets into a 3D globe.
